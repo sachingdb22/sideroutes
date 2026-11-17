@@ -22,8 +22,11 @@ export default function RootLayout({ children }) {
         <Header />
         {children}
         <Footer />
-        <Script src="https://cdn.trustindex.io/loader.js" strategy="afterInteractive" />
-        </body>
+        <Script
+          src="https://cdn.trustindex.io/loader.js"
+          strategy="lazyOnload"
+        />
+      </body>
     </html>
   );
 }

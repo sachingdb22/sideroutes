@@ -27,7 +27,7 @@ export default function Footer(){
                 <div className="row">
                     <div className="col col-25">
                         <h4>Talk To A Human</h4>
-                        <Link href="" className="btn">WhatsApp us</Link>
+                        <Link href="https://wa.me/+34931234567/" target="_blank" className="btn"><Image src="/whatsapp.svg" alt="WhatsaApp" width={25} height={25} /> WhatsApp us</Link>
                         <Link href="mailto:bookings@sideroutes.com" className="links">bookings@sideroutes.com</Link>
                         <Link href="tel:+34931234567" className="links">+34 931 234 567</Link>
                     </div>
@@ -120,7 +120,7 @@ export default function Footer(){
                 </div>
                 <div className="row mt-5">
                     <div className="col">
-                        <Image src="/logo-footer.svg" alt="Logo" width={420} height={77} />
+                        <Image src="/logo-footer.svg" alt="Logo" width={420} height={78} />
                     </div>
                 </div>
                 <hr />

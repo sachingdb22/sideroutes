@@ -19,6 +19,7 @@ img {max-width: 100%; height: auto;}
 
 
 /* Gap */
+.gap-0{gap: 0px !important}
 .gap-1{gap: 10px !important}
 .gap-2{gap: 20px !important}
 .gap-4{gap: 40px !important}
@@ -55,6 +56,7 @@ img {max-width: 100%; height: auto;}
 @media (min-width: 768px) {
   .container {max-width: 750px;}
   .grid-2{grid-template-columns: repeat(2, 1fr);}
+  .grid-3{grid-template-columns: repeat(3, 1fr);}
 }
 @media (min-width: 992px) {
   .container {

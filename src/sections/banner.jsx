@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function Banner() {
     return(
         <section className="banner">
-            <Image src="/banner.jpg" alt="Banner Image" width={1512} height={484} className="banner_img" />
+            <Image src="/banner.jpg" alt="Banner Image" fill className="banner_img" />
             <div className="container">
                 <div className="row">
                     <div className="col">

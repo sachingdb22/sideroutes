@@ -30,7 +30,7 @@ a {
 p{
   line-height: 1.4;
 }
-section{padding: 50px 0;}
+section{padding: 60px 0;}
 .icon-clock {
   display: inline-block;
   width: 1em;
@@ -415,12 +415,209 @@ header > .container {
 .private_tour .iconbox {
     max-width: 180px;
 }
+.private_tour .iconbox > img {
+    flex-shrink: 0;
+    align-self: center;
+}
 .imageGroup {
     display: flex;
     gap: 20px;
     align-items: flex-start;
     justify-content: center;
 }
+
+/* Team */
+.team{
+  background-color: #EBE5CA;
+  
+  .card{
+    background: var(--accent);
+    height: stretch;
+    border-radius: 28px;
+    padding: 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+
+    .caption{
+      background-color: var(--btn);
+      margin-left: auto;
+    }
+    ul li {  
+      padding: 20px 0;
+      list-style: none;
+      border-bottom: 1px solid var(--border);
+    span{
+      display: block;
+      font-size: 30px
+    }
+  }
+}
+.guide {
+    display: flex;
+    gap: 30px;
+    padding: 15px;
+    border-radius: 28px;
+    background-color: white;
+  img{
+    object-fit: cover;
+    border-radius: 28px;
+    align-self: flex-start;
+    height: stretch;
+  }
+
+  .guide_footer {
+    margin-top: 90px;
+    border-top: 1px solid;
+    padding-top: 30px;
+
+    .name {
+      font-size: clamp(16px, 1.4vw, 24px);
+      font-family: var(--font-inter);
+      color: var(--btn);
+      font-style: normal;
+    }
+    .designation{
+      font-size: 16px;
+      color: #595959;
+      font-style: normal;
+      font-family: var(--font-inter);
+    }
+  }
+  }
+}
+.guide > .content {
+    font-size: clamp(20px ,3vw, 34px);
+    padding: 20px;
+    font-family: serif;
+    text-transform: capitalize;
+    font-style: italic;
+}
+
+/* testimonials */
+.testimonials{
+  background-color: #F9F8F0;
+
+  .headingwrap{text-align: left;max-width: 100%;}
+  .card {
+    background-color: var(--accent);
+    color: #fff;
+    border-radius: 22px;
+    padding: 25px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .rating{
+      font-size: clamp(36px, 5vw, 56px);
+      line-height: 1;
+      big{
+        font-size: clamp(72px,8vw,110px);
+        font-weight: 500;
+      }
+      span{
+        font-size: clamp(36px, 5vw, 72px);
+      }
+    }
+    .stars {
+      color: #F8BB00;
+      font-size: 27px;
+      margin-bottom: 30px;
+    }
+    .btn_secondry{
+      margin-top: auto;
+      color: var(--btn-hover);
+    }
+  }
+}
+.testimonial{
+  background-color: white;
+  padding:30px 20px;
+  border-radius: 16px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+.testimonial_footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #d4d4d4;
+  padding-top: 18px;
+  margin-top: 50px;
+
+  .author{
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+
+    .name{
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+  .location{
+    font-size: 12px;
+  }
+}
+
+/* Plans Section */
+
+.plan{
+  .headingwrap {
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    justify-content: space-between;
+  }
+  .card{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 35px 30px 25px 30px;
+    border-radius: 30px;
+    background-size: cover !important;
+
+    h2{
+      font-size: clamp(24px, 3vw, 32px);
+      font-family: serif;
+      font-weight: 400;
+      font-style: italic;
+      text-transform: capitalize;
+      margin-bottom: 40px;
+    }
+    p{
+      margin-top: auto;
+      max-width: 280px;
+    }
+    ul li{
+      list-style: none;      
+      padding: 20px 30px;
+
+      &:not(:last-child){
+        border-bottom: 1px solid white;
+      }
+    }
+    .btn{
+      margin-top: 40px;
+      width: 100%;
+      text-align: center;
+    }
+    .btn_secondry{
+      color: var(--btn-hover)
+    }
+    .whatsapp{
+      background-color: var(--btn);
+      padding: 15px 20px;
+      display: inline-flex;      
+      gap: 10px;
+      align-items: center;
+      width: auto;
+    }
+  }
+}
+
 
 /* Newsletter Section */
 
@@ -506,9 +703,13 @@ footer{
     font-size: 14px;
     margin-bottom: 20px;
   }
-  .btn{
+  .btn {
     background-color: var(--btn-hover);
     margin-bottom: 30px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
   }
   .links{
     display: block;
