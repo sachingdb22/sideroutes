@@ -17,6 +17,7 @@ export default function Plan(){
                         </Link>
                     </div>
                     <div className="card" style={{"background": "#EBE5CA"}}>
+                        <div className="tag">VIP</div>
                         <span>Private Tour</span>
                         <h2>One of our tours,<br />just for you</h2>
                         <ul>
@@ -28,6 +29,7 @@ export default function Plan(){
                         <Link href="" className="btn btn_primary">Book A Private Tour</Link>
                     </div>
                     <div className="card" style={{"background": "var(--btn)", "color": "white"}}>
+                        <div className="tag">Most Personal</div>
                         <span>Custom Travel</span>
                         <h2>A day built around you:<br />your interests, your pace</h2>
                         <ul>

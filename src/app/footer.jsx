@@ -6,18 +6,19 @@ export default function Footer(){
         <>
         <section className="cta">
             <div className="container">
-                <div className="row align-end">
+                <div className="row align-center">
                     <div className="col">
+                    </div>
+                    <div className="col col-25">
                         <div className="headingwrap">
-                            <h2>Ready to take the<br />side routes?</h2>
+                            <h2>Something just for your group?</h2>
                         </div>
                     </div>
                     <div className="col">
-                        <div className="btn-group">
-                            <Link href="#" className="btn btn_primary">Book a group tour</Link>
-                            <Link href="#" className="btn btn_alt">Private Tour</Link>
-                            <Link href="#" className="btn btn_alt">Custom Travel</Link>
-                        </div>
+                        <p>From a family trip to a team get-together, start with the people you’re bringing.</p>
+                    </div>
+                    <div className="col">
+                        <Link href="#" className="btn btn_secondry">Explore Private Experiences</Link>
                     </div>
                 </div>
             </div>
@@ -118,9 +119,36 @@ export default function Footer(){
                         <p>128 City Road,<br />London EC1V 2NX UK</p>
                     </div>
                 </div>
-                <div className="row mt-5">
+                <div className="row align-center mt-5">
                     <div className="col">
-                        <Image src="/logo-footer.svg" alt="Logo" width={420} height={78} />
+                        <Image src="/logo.svg" alt="Logo" width={420} height={78} />
+                    </div>
+                    <div className="col">
+                        <ul className="social">
+                            <li>
+                                <Link href="">Instagram</Link>
+                            </li>
+                            <li>
+                                <Link href="">Facebook</Link>
+                            </li>
+                            <li>
+                                <Link href="">Youtube</Link>
+                            </li>
+                        </ul>
+                        <ul className="ratings">
+                            <li>
+                                <Link href=""><i className="icon-star"></i> 4,9 Google</Link>
+                            </li>
+                            <li>
+                                <Link href=""><i className="icon-star"></i>Tripadvisor</Link>
+                            </li>
+                            <li>
+                                <Link href=""><i className="icon-star"></i> GetYourGuide</Link>
+                            </li>
+                            <li>
+                                <Link href=""><i className="icon-star"></i> Viator</Link>
+                            </li>
+                        </ul>
                     </div>
                 </div>
                 <hr />

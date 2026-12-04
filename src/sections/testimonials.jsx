@@ -10,19 +10,11 @@ export default function Testimonials(){
         <section className="testimonials">
             <div className="container">
                 <div className="row">
-                    <div className="col col-30">
-                        <div className="card">
-                            <span>Traveller Reviews</span>
-                            <div className="rating"><big>4.9</big><span>/</span>5</div>
-                            <div className="stars">★★★★★</div>
-                            <p>Based on 1,500+ reviews across Google, Tripadvisor, Viator & GetYourGuide</p>
-                            <Link href="/reviews/" className="btn btn_secondry">Read All Reviews</Link>
-                        </div>
-                    </div>
                     <div className="col">
                         <div className="headingwrap">
-                            <h2>What our customers say</h2>
-                            <p>Same set itinerary, your own guide and your pace.</p>                            
+                            <div className="caption">A different side of the city</div>
+                            <h2>The stories you wouldn’t find on your own.</h2>
+                            <p>Follow local guides through the places they love, from old taverns to neighbourhood tables.</p>                            
                         </div>
                         <Suspense fallback={"loading"}>
                             <Swiper
@@ -34,7 +26,7 @@ export default function Testimonials(){
                                     delay: 3000,
                                     disableOnInteraction: false,
                                 }}
-                                breakpoints={{768: {slidesPerView: 2,},}}>
+                                breakpoints={{768: {slidesPerView: 2.5,},}}>
                                     <SwiperSlide>
                                         <div className="testimonial">
                                             “We call them side routes — the paths less traveled, the quiet piazzas, the tucked-away viewpoints — and they’re where the magic happens.”

@@ -68,8 +68,15 @@ export default function Header(){
                     <Image src="/logo.svg" alt="Logo" width={189} height={35} />
                 </Link>
                 <div className="right">
-                    <Link href="/our-tours/" className="btn btn_primary">Our Tours</Link>
-                    <Link href="/private-tours/" className="btn btn_secondary">Private Tours</Link>
+                    <nav>
+                        <ul>
+                            <li><Link href="/our-tours/">Destinations</Link></li>
+                            <li><Link href="/private-tours/">Private Tours</Link></li>
+                            <li><Link href="/corporate/">Corperate</Link></li>
+                            <li><Link href="/about-us/">About Us</Link></li>
+                            <li><Link href="/contact-us/">Contact Us</Link></li>
+                        </ul>
+                    </nav>
                 </div>
             </div>
         </header>

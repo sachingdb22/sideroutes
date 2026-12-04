@@ -4,8 +4,9 @@ export default function Tours() {
     return(
         <section className="tours">
           <div className="headingwrap">
-            <h2>Pick your city, pick your Tour</h2>
-            <p>A private tour isn't a smaller group — it's your guide, your pace</p>
+            <div className="caption">Start with an experience</div>
+            <h2>Find your next great day.</h2>
+            <p>Browse food, history and local stories. Pick a city to find your tour.</p>
           </div>
           <div className="tours_filter">
             <div className="wrapper">
@@ -27,6 +28,7 @@ export default function Tours() {
                         height={360}
                         className="img-fluid"
                     />
+                    <span className="tag">Top Rated</span>
                 </Link>              
                 <div className="content">
                     <p>London</p> 
@@ -39,7 +41,7 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€22</span></div>                 
                     </div>                
                 </div>         
@@ -61,7 +63,7 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€25</span></div>                 
                     </div>                
                 </div>         
@@ -83,8 +85,8 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
-                    <div>From <span className="price">€20</span></div>                 
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
+                    <div>From <span className="price"><strike>€30</strike> €20</span></div>                 
                     </div>                
                 </div>         
             </div>
@@ -105,7 +107,7 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€110</span></div>                 
                     </div>                
                 </div>         
@@ -127,7 +129,7 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€110</span></div>                 
                     </div>                
                 </div>         
@@ -149,8 +151,8 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
-                    <div>From <span className="price">€20</span></div>                 
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
+                    <div>From <span className="price"><strike>€30</strike> €20</span></div>                 
                     </div>                
                 </div>         
             </div>
@@ -171,7 +173,7 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€25</span></div>                 
                     </div>                
                 </div>         
@@ -197,13 +199,13 @@ export default function Tours() {
                         <li><i className="icon-clock"></i> 2hrs</li>
                     </ul>
                     <div className="meta">
-                    <div className="avg_rating"><span>4.9</span> ⭐(179)</div>
+                    <div className="avg_rating"><span>4.9</span> <i className="icon-star"></i>(179)</div>
                     <div>From <span className="price">€22</span></div>                 
                     </div>                
                 </div>         
             </div>
           </div>
-          <Link href="/our-tours/" className="btn btn_primary">View All Tours</Link>
+          <Link href="/our-tours/" className="btn btn_primary">All Group Tours</Link>
       </section>
     );
 }
